@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Primeros Auxilios Informaticos | SM</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Primeros Auxilios Informaticos | SM</h1>
+
+        <section>
+            <h2>Escanear una URL</h2>
+            <input type="text" id="urlInput" placeholder="Enter URL (ejemplo, https://ejemplo.com)">
+            <button onclick="scanURL()">Escanear URL</button>
+        </section>
+
+        <section>
+            <h2>Escanear un archivo</h2>
+            <input type="file" id="fileInput">
+            <button onclick="scanFile()">Escanear Archivo</button>
+        </section>
+
+        <div id="result"></div>
+
+        <div id="fullReportModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <h2>Reporte Completo</h2>
+                <div id="fullReportContent"></div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
